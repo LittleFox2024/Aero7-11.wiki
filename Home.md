@@ -18,3 +18,6 @@ I am making this with Windows 11 24H2 in mind. Many of the basic parts are the s
 2. In the Basic Parts section, there will be notes on commonly used controls and how they work.
 3. In the Advanced Parts section, there will be notes on lesser used controls.
 4. In the All Classes section, all parts with notes will be included in alphabetical order.
+
+
+I recommend starting with the [Buttons](./Buttons), even if you know what you’re doing or don’t plan to change buttons. This is because I’m still working on this, and that article will help you understand some terminology and how stuff works, as well as how I explain things (not well, I know).
