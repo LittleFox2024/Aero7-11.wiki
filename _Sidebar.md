@@ -1,4 +1,4 @@
-* [Home](https://github.com/LittleFox2024/Aero7-11/wiki)
+* [Home](wiki)
 * [Getting Started](wiki/Getting-Started)
 
 <details>
