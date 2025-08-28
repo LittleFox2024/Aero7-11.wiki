@@ -5,7 +5,10 @@
 <summary>
 Basics
 </summary>
-[Buttons](wiki/Buttons)
+
+* <a href="../Buttons">Buttons</a>
+* <a href="../Menus">Menus</a>
+
 </details>
 
 <details>
