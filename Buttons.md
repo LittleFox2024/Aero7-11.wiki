@@ -96,8 +96,4 @@ This is a type of button introduced mostly used with wizards from Windows Vista 
 This is the arrow shown in a CommandLink. There are seven images, each in the style Normal - Hot - Pressed - Disabled - Default.
 
 
-
-
-
-*For more information on buttons not covered here, see the advanced section, or you can look in the list of classes.*
-
+**Next: [Menus](./Menus)**
