@@ -31,3 +31,5 @@ Visual Style are implemented in classes (or parts). Each class contains informat
 
 
 In Windows XP, visual styles used a much different layout. You can open them in something like Resource Hacker and access all parts in a text based format. I have no experience with them, and many resources are available online, so I will ***not*** be covering anything specific to them.
+
+**Next: [Buttons](./Buttons)**
