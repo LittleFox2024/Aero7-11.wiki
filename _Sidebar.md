@@ -1,5 +1,5 @@
-### [Home](Home)
-### [Getting Started](wiki/Getting-Started)
+**[Home](Home)**\
+**[Getting Started](wiki/Getting-Started)**
 
 <details>
 <summary>
