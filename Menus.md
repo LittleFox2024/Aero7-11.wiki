@@ -94,3 +94,7 @@ This is the small arrow that appears after menu items that can create a submenu.
 
 
 This is the background of an option on a menu. When the user hovers or clicks on an item in the menu, this allows it to change. For some reason, it is Part 27 since Windows 11 22H2. It has one image, composed of four states - Normal, Active/Hover, Disabled, and Disabled/Active/Hover. I don't know for sure, but I think in Windows 10 and earlier MenuItem was used instead.
+
+
+
+*For more information on menus not covered here, see the advanced section, or you can look in the list of classes.*
