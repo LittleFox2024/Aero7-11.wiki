@@ -5,7 +5,7 @@
 <summary>
 Basics
 </summary>
-In progress 
+[Buttons](wiki/Buttons)
 </details>
 
 <details>
