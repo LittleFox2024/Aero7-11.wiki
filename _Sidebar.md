@@ -1,4 +1,4 @@
-**[Home](Home)**
+**[Home](wiki/Home)**
 
 **[Getting Started](wiki/Getting-Started)**
 
@@ -7,8 +7,8 @@
 Basics
 </summary>
 
-* <a href="../Buttons">Buttons</a>
-* <a href="../Menus">Menus</a>
+* <a href="wiki/Buttons">Buttons</a>
+* <a href="wiki/Menus">Menus</a>
 
 </details>
 
