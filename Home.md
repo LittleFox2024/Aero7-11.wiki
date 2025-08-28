@@ -18,5 +18,3 @@ I am making this with Windows 11 24H2 in mind. Many of the basic parts are the s
 2. In the Basic Parts section, there will be notes on commonly used controls and how they work.
 3. In the Advanced Parts section, there will be notes on lesser used controls.
 4. In the All Classes section, all parts with notes will be included in alphabetical order.
-
-[test](./extra/test)
